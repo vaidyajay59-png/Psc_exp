@@ -1,0 +1,19 @@
+Q1. Check whether a number is Odd or Even
+
+#include <stdio.h>
+
+int main()
+{
+    int n;
+
+    printf("Enter number: ");
+    scanf("%d", &n);
+
+    if(n % 2 == 0)
+        printf("Even");
+    else
+        printf("Odd");
+
+    return 0;
+}
+
