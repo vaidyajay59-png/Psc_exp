@@ -1,4 +1,4 @@
-Q3. Sort array in ascending order
+//Q3. Sort array in ascending order
 #include <stdio.h>
 
 int main()
