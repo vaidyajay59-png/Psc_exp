@@ -1,4 +1,4 @@
-Q3. Sort product details alphabetically by name
+//Q3. Sort product details alphabetically by name
 
 #include <stdio.h>
 #include <string.h>
