@@ -1,4 +1,4 @@
-5. Check Prime Number
+//5. Check Prime Number
 #include <stdio.h>
 
 int main()
