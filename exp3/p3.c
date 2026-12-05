@@ -1,4 +1,4 @@
-Q3. Display Grade using if-else ladder
+//Q3. Display Grade using if-else ladder
 
 #include <stdio.h>
 
