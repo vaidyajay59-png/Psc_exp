@@ -1,4 +1,4 @@
-Q4. Calculator using separate functions
+//Q4. Calculator using separate functions
 
 #include <stdio.h>
 
