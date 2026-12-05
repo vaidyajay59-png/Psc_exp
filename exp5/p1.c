@@ -1,4 +1,4 @@
-Q1. Sum and Average of N numbers
+//Q1. Sum and Average of N numbers
 
 #include <stdio.h>
 
