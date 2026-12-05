@@ -1,4 +1,4 @@
-Q2. Convert lowercase to uppercase and uppercase to lowercase; count characters
+//Q2. Convert lowercase to uppercase and uppercase to lowercase; count characters
 #include <stdio.h>
 
 int main()
