@@ -1,4 +1,4 @@
-Q2. Check whether a number is Positive, Negative or Zero
+//Q2. Check whether a number is Positive, Negative or Zero
 
 #include <stdio.h>
 
