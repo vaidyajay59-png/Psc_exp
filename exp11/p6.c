@@ -1,4 +1,4 @@
-Q6. Student details using pointers and structures; display highest percentage
+//Q6. Student details using pointers and structures; display highest percentage
 #include <stdio.h>
 
 struct student
