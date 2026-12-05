@@ -1,4 +1,4 @@
-Q5. Insert an element at a particular index (0-based)
+//Q5. Insert an element at a particular index (0-based)
 #include <stdio.h>
 
 int main()
