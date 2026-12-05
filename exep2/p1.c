@@ -1,4 +1,4 @@
-Q1. Convert Fahrenheit into Celsius
+//Q1. Convert Fahrenheit into Celsius
 
 #include <stdio.h>
 
