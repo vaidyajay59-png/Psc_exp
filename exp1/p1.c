@@ -1,4 +1,4 @@
-Experiment 1 — Basic C programs
+//Experiment 1 — Basic C programs
 
 Q1. Display Hello World
 
