@@ -1,4 +1,4 @@
-Q4. Find maximum number using function returning pointer
+//Q4. Find maximum number using function returning pointer
 #include <stdio.h>
 
 int *maximum(int a[],int n)
