@@ -1,4 +1,4 @@
-Q1. Student result table and highest marks
+//Q1. Student result table and highest marks
 #include <stdio.h>
 
 
