@@ -1,4 +1,4 @@
-Q2. Store 10 persons and display information according to age
+//Q2. Store 10 persons and display information according to age
 #include <stdio.h>
 
 union details
