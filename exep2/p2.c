@@ -1,4 +1,4 @@
-Q2. Convert total days into Years, Months and Days
+//Q2. Convert total days into Years, Months and Days
 
 #include <stdio.h>
 
