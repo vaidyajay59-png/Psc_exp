@@ -1,4 +1,4 @@
-Q4. Update item price and quantity using function
+//Q4. Update item price and quantity using function
 #include <stdio.h>
 
 struct item
