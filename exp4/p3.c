@@ -1,4 +1,4 @@
-Q3. Fibonacci Series
+//Q3. Fibonacci Series
 #include <stdio.h>
 
 int main()
