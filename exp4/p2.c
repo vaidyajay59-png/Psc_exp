@@ -1,4 +1,4 @@
-Q2. Factorial of a number
+//Q2. Factorial of a number
 #include <stdio.h>
 
 int main()
