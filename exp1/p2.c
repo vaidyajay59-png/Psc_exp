@@ -1,4 +1,4 @@
-Q2. Demonstrate \n and \t escape sequences
+//Q2. Demonstrate \n and \t escape sequences
 
 #include <stdio.h>
 
