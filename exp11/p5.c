@@ -1,4 +1,4 @@
-Q5. Check whether an N×N matrix is symmetric using pointers
+//Q5. Check whether an N×N matrix is symmetric using pointers
 #include <stdio.h>
 
 int main()
