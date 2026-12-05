@@ -1,4 +1,4 @@
-Q4. Check whether a string is Palindrome
+//Q4. Check whether a string is Palindrome
 #include <stdio.h>
 
 int main()
