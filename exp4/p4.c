@@ -1,4 +1,4 @@
-Q4. Count Blanks, Tabs and Newlines using getchar()
+//Q4. Count Blanks, Tabs and Newlines using getchar()
 #include <stdio.h>
 
 int main()
