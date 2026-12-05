@@ -1,4 +1,4 @@
-Q4. Find Minimum and Maximum and Swap Their Positions
+//Q4. Find Minimum and Maximum and Swap Their Positions
 #include <stdio.h>
 
 int main()
