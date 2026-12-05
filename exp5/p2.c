@@ -1,4 +1,4 @@
-Q2. Multiplication of two 3×3 matrices
+//Q2. Multiplication of two 3×3 matrices
 #include <stdio.h>
 
 int main()
