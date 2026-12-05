@@ -1,4 +1,4 @@
-Q1. Check whether a number is Odd or Even
+//Q1. Check whether a number is Odd or Even
 
 #include <stdio.h>
 
