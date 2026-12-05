@@ -1,4 +1,4 @@
-Q1. Calculate exponent using recursion
+//Q1. Calculate exponent using recursion
 
 #include <stdio.h>
 
