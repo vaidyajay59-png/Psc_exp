@@ -1,4 +1,4 @@
-Q1. Read characters from user, write them into a file and read the same file to display contents.
+//Q1. Read characters from user, write them into a file and read the same file to display contents.
 #include <stdio.h>
 
 int main()
