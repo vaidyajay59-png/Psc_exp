@@ -1,4 +1,4 @@
-Q1. Compare two strings without strcmp()
+//Q1. Compare two strings without strcmp()
 #include <stdio.h>
 
 int main()
