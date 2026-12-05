@@ -1,4 +1,4 @@
-Q4. Calculator using Switch Case
+//Q4. Calculator using Switch Case
 
 #include <stdio.h>
 
