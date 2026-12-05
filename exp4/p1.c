@@ -1,4 +1,4 @@
-Q1(a). Print star pattern
+//Q1(a). Print star pattern
 
 
 #include <stdio.h>
@@ -19,7 +19,7 @@ int main()
 }
 
 
-Q1(b). Print number pattern
+//Q1(b). Print number pattern
 
 #include <stdio.h>
 
@@ -41,7 +41,7 @@ int main()
 
 
 
-Q1(c). Print repeated number pattern
+//Q1(c). Print repeated number pattern
 #include <stdio.h>
 
 int main()
