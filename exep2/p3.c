@@ -1,4 +1,4 @@
-Q3. Convert seconds into Hours, Minutes and Seconds
+//Q3. Convert seconds into Hours, Minutes and Seconds
 
 #include <stdio.h>
 
