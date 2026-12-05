@@ -1,4 +1,4 @@
-Q1. Swap two numbers using pointers and function
+//Q1. Swap two numbers using pointers and function
 #include <stdio.h>
 
 void swap(int *a,int *b)
