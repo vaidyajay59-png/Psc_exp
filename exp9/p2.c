@@ -1,4 +1,4 @@
-Q2. Search product using ID
+//Q2. Search product using ID
 
 #include <stdio.h>
 
